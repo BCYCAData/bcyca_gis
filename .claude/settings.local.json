@@ -1,0 +1,51 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__supabase-dev__list_edge_functions",
+      "mcp__qgis-mcp__ping",
+      "Bash(for dir:*)",
+      "Bash(do echo:*)",
+      "Read(//c/Projects/CommunityMapping/BurrellCreek/GIS/ProjectScripts/github/bcyca_maps/**)",
+      "Bash(done)",
+      "Read(//c/Projects/CommunityMapping/BurrellCreek/GIS/ProjectScripts/**)",
+      "Read(//c/Projects/CommunityMapping/BurrellCreek/GIS/**)",
+      "Bash(python3 -c \":*)",
+      "mcp__supabase-prod__execute_sql",
+      "Read(//c/Users/akeown/.claude/projects/c--Projects-CommunityMapping-BurrellCreek-GIS-ProjectScripts-github-bcyca/maps/memory/**)",
+      "Read(//c/Users/akeown/.claude/projects/c--Projects-CommunityMapping-BurrellCreek-GIS-ProjectScripts-github-bcyca_maps/memory 2>/dev/**)",
+      "Read(//c/Users/akeown/.claude/projects/**)",
+      "Bash(ls -d C:/Users/akeown/.claude/projects/c--*)",
+      "Bash(while IFS= read -r line)",
+      "mcp__qgis-mcp__get_qgis_info",
+      "mcp__qgis-mcp__get_project_info",
+      "mcp__qgis-mcp__get_layers",
+      "mcp__qgis-mcp__get_layer_tree",
+      "mcp__qgis-mcp__list_layouts",
+      "mcp__qgis-mcp__move_layer_to_group",
+      "mcp__qgis-mcp__execute_code",
+      "mcp__qgis-mcp__create_new_project",
+      "mcp__qgis-mcp__set_project_crs",
+      "mcp__qgis-mcp__create_layer_group",
+      "mcp__qgis-mcp__add_raster_layer",
+      "mcp__qgis-mcp__set_layer_visibility",
+      "mcp__supabase-dev__execute_sql",
+      "mcp__qgis-mcp__transform_coordinates",
+      "mcp__qgis-mcp__set_canvas_extent",
+      "mcp__qgis-mcp__set_project_variable",
+      "mcp__qgis-mcp__save_project",
+      "mcp__qgis-mcp__load_project",
+      "mcp__qgis-mcp__get_layer_labeling",
+      "mcp__qgis-mcp__get_layer_features",
+      "mcp__qgis-mcp__export_layout",
+      "mcp__qgis-mcp__get_layer_extent",
+      "mcp__qgis-mcp__find_layer",
+      "mcp__qgis-mcp__get_selection",
+      "WebSearch",
+      "WebFetch(domain:www.spatial.nsw.gov.au)"
+    ],
+    "additionalDirectories": [
+      "C:\\Users\\akeown\\.claude\\projects\\c--Projects-CommunityMapping-BurrellCreek-GIS-ProjectScripts-github-bcyca\\maps\\memory",
+      "C:\\Users\\akeown\\.claude\\projects\\c--Projects-CommunityMapping-BurrellCreek-GIS-ProjectScripts-github-bcyca_maps\\memory"
+    ]
+  }
+}

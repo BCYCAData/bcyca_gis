@@ -1,0 +1,20 @@
+[project]
+name = "bcyca-maps"
+version = "0.2.0"
+description = "QGIS map production and spatial data maintenance for BCYCA/KYNG community fire safety program"
+requires-python = ">=3.12"
+
+# Only list packages NOT provided by OSGeo4W system site-packages
+dependencies = [
+    "python-dotenv>=1.0",
+    "requests>=2.31",
+]
+
+# Packages provided by OSGeo4W (documented here, not installed via pip):
+# psycopg2, GDAL, geopandas, shapely, PyQt5, etc.
+# QGIS Python bindings come from: apps/qgis-ltr/python (via .pth file)
+
+# System prerequisite for scripts/package_kyng.py PDF compression:
+#   Ghostscript on PATH (Windows: `choco install ghostscript` for gswin64c;
+#   Linux: `apt install ghostscript` for gs). Override via GHOSTSCRIPT_PATH
+#   in .env, or pass --compress none to skip compression.

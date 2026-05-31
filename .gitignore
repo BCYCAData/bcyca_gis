@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+
+# Environment
+.env
+
+# QGIS
+*.qgz~
+*.qgs~
+*.pyc
+
+# Output files (generated, not version controlled)
+output/maps/*.pdf
+output/reports/*.csv
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+*.code-workspace
+
+# Local folders (not version controlled)
+scripts/
+sql/
+styles/
+templates/
+wms/

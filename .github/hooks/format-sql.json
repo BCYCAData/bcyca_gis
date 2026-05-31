@@ -1,0 +1,11 @@
+{
+  "hooks": {
+    "PostToolUse": [
+      {
+        "type": "command",
+        "command": "powershell -NoProfile -Command \"$f = $env:TOOL_INPUT_filePath; if ($f -and $f -match '\\.sql$') { $c = Get-Content $f -Raw; $changed = $false; $new = [regex]::Replace($c, '(?<!extensions\\.)\\b(ST_\\w+)', { param($m) $changed = $true; 'extensions.' + $m.Value }); if ($new -ne $c) { Set-Content $f $new -NoNewline; Write-Host \\\"Fixed: added extensions. prefix to PostGIS functions in $f\\\" } }\"",
+        "timeout": 10
+      }
+    ]
+  }
+}

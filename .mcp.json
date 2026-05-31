@@ -1,0 +1,20 @@
+{
+  "mcpServers": {
+    "qgis-mcp": {
+      "command": "uvx",
+      "args": [
+        "--from",
+        "git+https://github.com/nkarasiak/qgis-mcp",
+        "qgis-mcp-server"
+      ]
+    },
+    "supabase-prod": {
+      "command": "npx",
+      "args": ["-y", "@supabase/mcp-server-supabase@latest", "--read-only", "--project-ref", "oiwbamoupmoudqwautha"]
+    },
+    "supabase-dev": {
+      "command": "npx",
+      "args": ["-y", "@supabase/mcp-server-supabase@latest", "--project-ref", "swyytxokzdqqitszxaep"]
+    }
+  }
+}
